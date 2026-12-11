@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**sravani308/sravani308** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋, I'm Sravani!
 
-Here are some ideas to get you started:
+### 💻 B.Tech Computer Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile! 🚀
+
+### 🙋‍♀️ About Me
+- 🎓 B.Tech CSE Student
+- 🌱 Learning new technologies
+- 💡 Interested in Artificial Intelligence and Software Development
+- 💻 Building projects and improving my coding skills
+
+### 🛠️ Skills & Technologies
+- C
+- Python
+- Java
+- HTML
+- CSS
+- JavaScript
+- Flutter
+
+### 🚀 My Projects
+- Age Calculator
+- Portfolio Website
+- CodSoft Internship Tasks
+- Java Calculator
+
+### 🎯 My Goals
+- Become a skilled Software Developer
+- Build real-world applications
+- Learn and grow every day
+
+### 🤝 Connect With Me
+- GitHub: @sravani308
+
+---
+⭐ Thanks for visiting my profile!
+
